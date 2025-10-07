@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+plotly
+seaborn
+matplotlib
+openpyxl
+xlrd
+openai
+google-generativeai
+anthropic
+reportlab
+python-dotenv
+streamlit-option-menu
+flask
+flask-cors
